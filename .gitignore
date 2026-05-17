@@ -1,0 +1,6 @@
+/vendor
+/cache
+composer.lock
+.phpunit.cache
+.env
+phpstan.neon
